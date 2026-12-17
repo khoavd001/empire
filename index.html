@@ -1,70 +1,105 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Empire — Bondy &amp; Noctra for iPhone</title>
-<meta name="description" content="Empire builds iPhone apps for everyday life. Keep a shared journal with Bondy and mix soothing sounds for sleep with Noctra.">
-<link rel="preload" href="assets/dusk.webp" as="image" media="(min-width:701px)">
-<link rel="preload" href="assets/dusk-phone.webp" as="image" media="(max-width:700px)">
-<link rel="stylesheet" href="style.css">
-<script defer src="site.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Empire Studio — Bondy &amp; Noctra for iOS and Android</title>
+  <meta name="description" content="Meet Bondy, a private journal for couples, and Noctra, a white noise and sleep sound mixer. Made by Empire in Ho Chi Minh City for iOS and Android.">
+  <meta property="og:image" content="https://empire.flashhub.net/assets/saigon.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
 </head>
 <body>
-<div class="landscape">
-<header>
-  <a class="logo" href="./"><i aria-hidden="true"></i>Empire</a>
-  <nav><a href="#bondy">Bondy</a><a href="#noctra">Noctra</a></nav>
-  <div class="actions"><button id="lang" aria-label="Tiếng Việt">VI</button><a class="contact" href="mailto:khoavd111@gmail.com"><span data-vi="Liên hệ">Get in touch</span> ↗</a></div>
-</header>
-<div class="hero">
-  <h1><span data-vi="Gần nhau hơn.">Closer days.</span> <em data-vi="Đêm dịu êm.">Quieter nights.</em></h1>
-  <p class="intro" data-vi="Ứng dụng iPhone để lưu kỷ niệm cùng nhau và thư giãn trước giờ ngủ.">We make iPhone apps for sharing memories and unwinding at bedtime.</p>
-</div>
-<a class="explore" href="#apps"><span data-vi="Khám phá ứng dụng">Explore our apps</span><b aria-hidden="true">↓</b></a>
-</div>
-<main>
-  <section id="apps" aria-label="Apps">
-    <article id="bondy">
-      <div class="copy">
-      <img class="icon" src="assets/bondy.webp" alt="">
-      <h2>Bondy</h2>
-      <p data-vi="Viết nhật ký cùng nhau, lưu ảnh và đếm ngược đến ngày kỷ niệm tiếp theo của hai bạn.">Keep a journal together, save photos and count down to your next anniversary.</p>
-      <a class="store" href="https://apps.apple.com/us/app/bondy-nh%E1%BA%ADt-k%C3%BD-c%E1%BA%B7p-%C4%91%C3%B4i/id6787484172?l=vi" aria-label="Bondy — App Store"><span data-vi="Tải trên App Store">View on App Store</span> ↗</a>
+  <div class="cover" id="top">
+    <header class="wrap">
+      <a class="logo" href="#top"><i aria-hidden="true"></i>Empire</a>
+      <nav>
+        <a href="#bondy">Bondy</a>
+        <a href="#noctra">Noctra</a>
+        <a href="#studio" data-vi="Giới thiệu">Studio</a>
+      </nav>
+      <div class="actions">
+        <button id="lang" aria-label="Tiếng Việt">VI</button>
+        <a class="contact" href="mailto:khoavd111@gmail.com"><span data-vi="Liên hệ">Get in touch</span> ↗</a>
       </div>
-      <button class="photo" aria-haspopup="dialog">
-        <img src="assets/bondy0.webp" alt="Bondy" width="600" height="1300">
-        <span aria-hidden="true">⤢</span>
-      </button>
-      <div class="controls"></div>
-    </article>
-    <article id="noctra">
-      <div class="copy">
-      <img class="icon" src="assets/noctra.webp" alt="">
-      <h2>Noctra</h2>
-      <p data-vi="Phối tiếng mưa, sóng biển và tiếng ồn trắng. Hẹn giờ để âm thanh nhỏ dần khi bạn chìm vào giấc ngủ.">Blend rain, waves and white noise. Set a timer to fade the sounds out as you drift off.</p>
-      <a class="store" href="https://apps.apple.com/vn/app/noctra-sleep-white-noise/id6786351292" aria-label="Noctra — App Store"><span data-vi="Tải trên App Store">View on App Store</span> ↗</a>
+    </header>
+    <div class="hero wrap">
+      <div>
+        <h1><span data-vi="Gần nhau hơn.">Closer days.</span> <em data-vi="Đêm dịu êm.">Quieter nights.</em></h1>
+        <p data-vi="Lưu kỷ niệm cùng người thương với Bondy. Thả lỏng trước giờ ngủ với Noctra. Có trên iPhone và Android.">Keep a journal together with Bondy. Unwind with Noctra at bedtime. Available on iPhone and Android.</p>
+        <div class="shortcuts">
+          <a href="#bondy"><img src="assets/bondy.webp" alt="">Bondy <span>↓</span></a>
+          <a href="#noctra"><img src="assets/noctra.webp" alt="">Noctra <span>↓</span></a>
+        </div>
       </div>
-      <button class="photo" aria-haspopup="dialog">
-        <img src="assets/noctra0.webp" alt="Noctra" width="600" height="1300">
-        <span aria-hidden="true">⤢</span>
-      </button>
-      <div class="controls"></div>
+      <div class="phones" aria-hidden="true">
+        <div class="device day"><img src="assets/bondy-play0.webp" alt="" fetchpriority="high"></div>
+        <div class="device night"><img src="assets/noctra-play5.webp" alt="" fetchpriority="high"></div>
+      </div>
+    </div>
+  </div>
+  <main>
+    <article id="bondy" data-count="6">
+      <div class="product wrap">
+        <div class="copy">
+          <div class="identity"><img src="assets/bondy.webp" alt=""><h2>Bondy</h2></div>
+          <h3 data-vi="Nhật ký của hai đứa.">A journal for two.</h3>
+          <p data-vi="Từ buổi hẹn đầu tiên đến một chiều đi dạo, lưu lại câu chuyện của hai bạn bằng ảnh, vài dòng nhật ký và những dấu ghim trên bản đồ. Cùng đếm ngày yêu và đặt lời nhắc cho dịp kỷ niệm.">Save the details of your first date or a quiet walk home. Add photos, write together and pin memories to a shared map. Count your days together and set reminders for anniversaries.</p>
+          <div class="stores">
+            <a href="https://apps.apple.com/us/app/id6787484172" aria-label="Bondy — App Store"><small data-vi="Tải trên">Download on the</small>App Store <b>↗</b></a>
+            <a href="https://play.google.com/store/apps/details?id=com.lovedairy.app" aria-label="Bondy — Google Play"><small data-vi="Tải trên">Get it on</small>Google Play <b>↗</b></a>
+          </div>
+        </div>
+        <div class="gallery"></div>
+      </div>
     </article>
-  </section>
-  <aside>
-    <h2 data-vi="Về Empire">About Empire</h2>
-    <p data-vi="Mình là Khoa Vũ, lập trình viên đứng sau Empire tại TP. Hồ Chí Minh. Mình làm Bondy để các cặp đôi có một nơi riêng lưu giữ kỷ niệm, và Noctra để mỗi người tự chọn âm thanh dễ chịu cho một đêm ngon giấc.">I’m Khoa Vũ, the developer behind Empire, an independent iOS studio in Ho Chi Minh City. I built Bondy to give couples a private place for their memories, and Noctra to help people find the sounds they like to fall asleep to.</p>
-  </aside>
-  <dialog aria-label="App Store">
-    <button class="close" aria-label="Close">×</button>
+    <article id="noctra" data-count="5">
+      <div class="product wrap">
+        <div class="copy">
+          <div class="identity"><img src="assets/noctra.webp" alt=""><h2>Noctra</h2></div>
+          <h3 data-vi="Âm thanh cho giấc ngủ.">Your bedtime mix.</h3>
+          <p data-vi="Thêm tiếng mưa vào tiếng sóng, hòa một chút tiếng ồn trắng rồi chỉnh âm lượng từng lớp theo ý bạn. Đặt hẹn giờ để âm thanh nhỏ dần khi bạn chìm vào giấc ngủ.">Layer rain over ocean waves, add a little white noise and adjust each sound until it feels right. Set a timer for a gentle fade as you fall asleep.</p>
+          <div class="stores">
+            <a href="https://apps.apple.com/vn/app/noctra-sleep-white-noise/id6786351292" aria-label="Noctra — App Store"><small data-vi="Tải trên">Download on the</small>App Store <b>↗</b></a>
+            <a href="https://play.google.com/store/apps/details?id=com.aiwhitenoise.noctra" aria-label="Noctra — Google Play"><small data-vi="Tải trên">Get it on</small>Google Play <b>↗</b></a>
+          </div>
+        </div>
+        <div class="gallery"></div>
+      </div>
+    </article>
+    <section class="studio wrap" id="studio">
+      <img src="assets/saigon.webp" alt="Ho Chi Minh City" width="1586" height="992" loading="lazy">
+      <div>
+        <h2 data-vi="Về Empire">About Empire</h2>
+        <p data-vi="Mình là Khoa Vũ, người sáng lập Empire, một studio ứng dụng độc lập tại TP. Hồ Chí Minh. Mình tự thiết kế và phát triển Bondy và Noctra cho iOS và Android.">I’m Khoa Vũ, the founder of Empire, an independent mobile studio in Ho Chi Minh City. I design and develop Bondy and Noctra for iOS and Android.</p>
+        <p data-vi="Mình làm Bondy để các cặp đôi có một nơi riêng lưu giữ chuyện thường ngày. Với Noctra, mình muốn bạn tìm được âm thanh dễ chịu cho căn phòng của mình rồi yên tâm đặt điện thoại xuống.">I built Bondy so couples could keep a private record of ordinary days. With Noctra, I wanted to make it easy to find a sound that suits your room and put your phone down for the night.</p>
+        <a href="mailto:khoavd111@gmail.com" data-vi="Gửi góp ý cho Khoa ↗">Send Khoa feedback ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="logo" href="#top"><i aria-hidden="true"></i>Empire</a>
+    <a href="https://khoavd001.github.io/love-days-legal/privacy_policy.html" data-vi="Quyền riêng tư Bondy">Bondy privacy</a>
+    <a href="https://khoavd001.github.io/ai-white-noise/privacy-policy/" data-vi="Quyền riêng tư Noctra iOS">Noctra iOS privacy</a>
+    <a href="https://gist.githubusercontent.com/khoavd001/783d9ae728fabd9e275bc433584eb6c5/raw/305134145525e5b00ec4b88ff1155aace2639de5/privacy-policy.md" data-vi="Quyền riêng tư Noctra Android">Noctra Android privacy</a>
+  </footer>
+  <template id="gallery-template">
+    <div class="toolbar">
+      <div class="switch">
+        <button aria-pressed="true">iPhone</button>
+        <button aria-pressed="false">Android</button>
+      </div>
+      <div class="arrows">
+        <button class="prev">←</button>
+        <button class="next">→</button>
+      </div>
+    </div>
+    <div class="strip"></div>
+  </template>
+  <dialog>
+    <button class="close" autofocus>×</button>
     <img alt="">
-    <div class="controls"></div>
+    <div class="arrows"><button class="prev">←</button><output></output><button class="next">→</button></div>
   </dialog>
-</main>
-<footer>
-  <span>© Empire · Khoa Vũ</span>
-  <a href="https://khoavd001.github.io/love-days-legal/privacy_policy.html" data-vi="Quyền riêng tư Bondy">Bondy privacy</a>
-  <a href="https://khoavd001.github.io/ai-white-noise/privacy-policy/" data-vi="Quyền riêng tư Noctra">Noctra privacy</a>
-</footer>
-</body></html>
+</body>
+</html>
