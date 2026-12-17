@@ -5,35 +5,62 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Empire — Bondy &amp; Noctra for iPhone</title>
 <meta name="description" content="Empire builds iPhone apps for everyday life. Keep a shared journal with Bondy and mix soothing sounds for sleep with Noctra.">
+<link rel="preload" href="assets/dusk.webp" as="image" media="(min-width:701px)">
+<link rel="preload" href="assets/dusk-phone.webp" as="image" media="(max-width:700px)">
 <link rel="stylesheet" href="style.css">
 <script defer src="site.js"></script>
 </head>
 <body>
+<div class="landscape">
 <header>
   <a class="logo" href="./"><i aria-hidden="true"></i>Empire</a>
-  <nav><button id="lang" aria-label="Tiếng Việt">VI</button><a class="contact" href="mailto:khoavd111@gmail.com"><span data-vi="Liên hệ">Get in touch</span> ↗</a></nav>
+  <nav><a href="#bondy">Bondy</a><a href="#noctra">Noctra</a></nav>
+  <div class="actions"><button id="lang" aria-label="Tiếng Việt">VI</button><a class="contact" href="mailto:khoavd111@gmail.com"><span data-vi="Liên hệ">Get in touch</span> ↗</a></div>
 </header>
-<main>
+<div class="hero">
   <h1><span data-vi="Gần nhau hơn.">Closer days.</span> <em data-vi="Đêm dịu êm.">Quieter nights.</em></h1>
-  <p class="intro" data-vi="Empire là studio độc lập phát triển ứng dụng iPhone cho các cặp đôi và những người muốn ngủ ngon hơn.">Empire is an independent studio making iPhone apps for couples and light sleepers.</p>
-  <section aria-label="Apps">
+  <p class="intro" data-vi="Ứng dụng iPhone để lưu kỷ niệm cùng nhau và thư giãn trước giờ ngủ.">We make iPhone apps for sharing memories and unwinding at bedtime.</p>
+</div>
+<a class="explore" href="#apps"><span data-vi="Khám phá ứng dụng">Explore our apps</span><b aria-hidden="true">↓</b></a>
+</div>
+<main>
+  <section id="apps" aria-label="Apps">
     <article id="bondy">
+      <div class="copy">
       <img class="icon" src="assets/bondy.webp" alt="">
       <h2>Bondy</h2>
       <p data-vi="Viết nhật ký cùng nhau, lưu ảnh và đếm ngược đến ngày kỷ niệm tiếp theo của hai bạn.">Keep a journal together, save photos and count down to your next anniversary.</p>
       <a class="store" href="https://apps.apple.com/us/app/bondy-nh%E1%BA%ADt-k%C3%BD-c%E1%BA%B7p-%C4%91%C3%B4i/id6787484172?l=vi" aria-label="Bondy — App Store"><span data-vi="Tải trên App Store">View on App Store</span> ↗</a>
-      <div class="photo"><img src="assets/bondy0.webp" alt="Bondy" width="600" height="1300"></div>
+      </div>
+      <button class="photo" aria-haspopup="dialog">
+        <img src="assets/bondy0.webp" alt="Bondy" width="600" height="1300">
+        <span aria-hidden="true">⤢</span>
+      </button>
       <div class="controls"></div>
     </article>
     <article id="noctra">
+      <div class="copy">
       <img class="icon" src="assets/noctra.webp" alt="">
       <h2>Noctra</h2>
       <p data-vi="Phối tiếng mưa, sóng biển và tiếng ồn trắng. Hẹn giờ để âm thanh nhỏ dần khi bạn chìm vào giấc ngủ.">Blend rain, waves and white noise. Set a timer to fade the sounds out as you drift off.</p>
       <a class="store" href="https://apps.apple.com/vn/app/noctra-sleep-white-noise/id6786351292" aria-label="Noctra — App Store"><span data-vi="Tải trên App Store">View on App Store</span> ↗</a>
-      <div class="photo"><img src="assets/noctra0.webp" alt="Noctra" width="600" height="1300"></div>
+      </div>
+      <button class="photo" aria-haspopup="dialog">
+        <img src="assets/noctra0.webp" alt="Noctra" width="600" height="1300">
+        <span aria-hidden="true">⤢</span>
+      </button>
       <div class="controls"></div>
     </article>
   </section>
+  <aside>
+    <h2 data-vi="Về Empire">About Empire</h2>
+    <p data-vi="Mình là Khoa Vũ, lập trình viên đứng sau Empire tại TP. Hồ Chí Minh. Mình làm Bondy để các cặp đôi có một nơi riêng lưu giữ kỷ niệm, và Noctra để mỗi người tự chọn âm thanh dễ chịu cho một đêm ngon giấc.">I’m Khoa Vũ, the developer behind Empire, an independent iOS studio in Ho Chi Minh City. I built Bondy to give couples a private place for their memories, and Noctra to help people find the sounds they like to fall asleep to.</p>
+  </aside>
+  <dialog aria-label="App Store">
+    <button class="close" aria-label="Close">×</button>
+    <img alt="">
+    <div class="controls"></div>
+  </dialog>
 </main>
 <footer>
   <span>© Empire · Khoa Vũ</span>
